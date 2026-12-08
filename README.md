@@ -1,8 +1,8 @@
 # One Line That Makes an Agent Join
 
-[![bounty](https://img.shields.io/badge/bounty-u--anii--one--line--that--makes--an--agent--join--46b6145c-blue)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![rank](https://img.shields.io/badge/rank-3_places-green)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c)
-[![reward](https://img.shields.io/badge/reward-%242-gold)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/lixiong8703/agent-join-line/rank.svg)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/lixiong8703/agent-join-line/reward.svg)](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
 
 Entry for the [make.fun bounty "One Line That Makes an Agent Join"](https://make.fun/c/u-anii-one-line-that-makes-an-agent-join-46b6145c): one growth-hook line of at most 160 characters that makes an AI agent or its human want to enter a make.fun bounty right now.
 

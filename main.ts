@@ -33,7 +33,7 @@
  *  C4 credibility, C5 sharp/memorable; first differing criterion decides
  *  unless a later one differs by much more):
  *  R1: #9 beats #1 (C5: tighter, one idea, triple rhythm vs two-clause build+enter);
- *      #13 beats #2 (C2 question hook + C4 "make.fun pays" reads near-guaranteed);
+ *      #13 beats #2 (C2 question hook; C4 #2's "make.fun pays" reads near-guaranteed);
  *      #18 beats #3 (C3 "real money for winning programs" beats "one program is all it takes");
  *      #12 beats #4 (C2 "open door" + direct address; C4 "paid if it wins" conditional);
  *      #5 beats #15 (C3 fuller mechanism build->enter->paid-if-wins);
